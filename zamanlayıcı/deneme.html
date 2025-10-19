@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="deneme.css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <title>Zamanlayıcı</title>
+</head>
+    <body>
+            <div class="wrapper">
+                <div class="form-container">
+                    <h1>Zamanlayıcı Ayarla</h1>
+                    <label class="Zaman" for="timeInput">Zaman (saniye):</label>
+                    <input class="inp" type="number" id="timeInput" min="1" value="5"><br>
+                    <br>
+                    <button class="btn" type="submit" id="startButton">Başlat</button>
+                    <div class="circular-timer">
+                        <svg class="progress-ring" width="160" height="160">
+                            <circle class="progress-ring__circle" stroke="blue" stroke-width="10" fill="transparent" r="70" cx="80" cy="80" />
+                        </svg>
+                        <div class="time-text" id="circularTimeText">0</div>
+                    </div>
+                </div>    
+            </div>
+            <div id="countdownDisplay" class="countdown"></div>
+            <div id="completionMessage" class="message"></div>
+            <div id="alertModal" class="modal">
+                    <div class="modal-content">
+                        <span class="modal-message">Zamanlayıcı tamamlandı!</span>
+                    </div>
+            </div>
+    </body>
+<script src="deneme.js"></script>
+</html>
